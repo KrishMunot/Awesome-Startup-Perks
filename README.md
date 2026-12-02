@@ -86,6 +86,7 @@ This repo focuses on live, practical programs that help early-stage teams build 
 - **Miro Startup Program** – Credits and discounts for collaborative whiteboarding and diagramming.  
 - **Retool for Startups** – Credits and discounts for building internal tools using Retool.  
 - **Linear for Startups** – Discounted project management and issue tracking for startups.  
+- **[Meetful Startup Perks](https://meetful.com/perks)** – 1 month of Meetful Premium free (no card required) for startups and builders; 3 months free for VC- or accelerator-backed teams via [funded partner perks](https://meetful.com/perks/funded).
 
 ---
 
